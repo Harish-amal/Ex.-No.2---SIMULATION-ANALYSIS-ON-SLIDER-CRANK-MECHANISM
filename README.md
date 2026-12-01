@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
 
-## DATE: 
+## DATE: 01-12-2026
 
 ## AIM:
 ###   To determine & simulate the displacement & velocity analysis for the given slider crank mechanism. 
@@ -17,37 +17,25 @@
 ###   ●	Geometry instruments.
 
 ## PROCEDURE:
-###Step 1: Open Mech Analyzer and select the slider-crank mechanism analysis module.
+Step 1: Open Mech Analyzer and select the slider-crank mechanism analysis module.
 
-###Step 2: Enter the crank length CB = 200 mm and connecting-rod length BA = 600 mm.
+Step 2: Enter the crank length CB = 200 mm and connecting-rod length BA = 600 mm.
 
-###Step 3: Set the slider to move along its guide and configure the mechanism to match the position shown in the diagram.
+Step 3: Set the slider to move along its guide and configure the mechanism to match the position shown in the diagram.
 
-###Step 4: Enter the crankshaft angular speed as 50 rad/s and angular acceleration as 800 rad/s², using the directions shown in the diagram.
+Step 4: Enter the crankshaft angular speed as 50 rad/s and angular acceleration as 800 rad/s², using the directions shown in the diagram.
 
-###Step 5: Run the simulation and observe the slider’s displacement and velocity, along with the connecting rod’s motion, at the shown crank position.
+Step 5: Run the simulation and observe the slider’s displacement and velocity, along with the connecting rod’s motion, at the shown crank position.
 
-###Step 6: Record the results and save or capture the simulation output for the lab record.
-## Velocity diagram
-###  Scale: 10 m/s = 100 mm (say) 
-###  1. The fixed point C appears as a stationary point in the velocity diagram 
-###  2. Draw the vector bc of length 100 mm, perpendicular to the crank CB from the configuration diagram 
-###  3. At b, draw a projection line perpendicular to AB from the configuration diagram 
-###  4. Draw a horizontal at c, meeting the projection from b at a. join ca to complete the velocity diagram.
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/23ca1772-5a92-4b8b-a8bc-e149da33d297)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/d1412f9a-dcab-4433-a9a5-b5d6d19257b9)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/b703f1f3-def1-4fd9-a9da-6b5c4d57b632)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/188cba1a-fe54-4549-a6e5-3bb6b8d7b120)
+Step 6: Record the results and save or capture the simulation output for the lab record.
 
 ## Output
+<img width="997" height="573" alt="image" src="https://github.com/user-attachments/assets/ff401f08-3775-440a-9a27-64848959449c" />
+<img width="1002" height="575" alt="image" src="https://github.com/user-attachments/assets/8779b0c5-b76f-412b-a8e1-9dd4496ddf86" />
 
 
-### Name:
-### Register Number: 
+### Name: Harish Amal S
+### Register Number: 26014406
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
