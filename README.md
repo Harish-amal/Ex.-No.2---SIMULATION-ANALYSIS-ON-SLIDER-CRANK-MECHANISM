@@ -17,17 +17,17 @@
 ###   ●	Geometry instruments.
 
 ## PROCEDURE:
-###  Configuration diagram
-###  Assume scale 1:10
-###  1. Draw a horizontal line and locate C 
-###  2. At C, draw CB of length 20 mm inclined at 1200 
-###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
+###Step 1: Open Mech Analyzer and select the slider-crank mechanism analysis module.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/0e905314-0fc5-4e13-a513-67c95aced702)
+###Step 2: Enter the crank length CB = 200 mm and connecting-rod length BA = 600 mm.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/590ca17d-5a31-427c-816d-975478542bcd)
+###Step 3: Set the slider to move along its guide and configure the mechanism to match the position shown in the diagram.
 
+###Step 4: Enter the crankshaft angular speed as 50 rad/s and angular acceleration as 800 rad/s², using the directions shown in the diagram.
 
+###Step 5: Run the simulation and observe the slider’s displacement and velocity, along with the connecting rod’s motion, at the shown crank position.
+
+###Step 6: Record the results and save or capture the simulation output for the lab record.
 ## Velocity diagram
 ###  Scale: 10 m/s = 100 mm (say) 
 ###  1. The fixed point C appears as a stationary point in the velocity diagram 
